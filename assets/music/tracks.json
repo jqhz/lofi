@@ -1,0 +1,8 @@
+[
+  { "file": "track-01.mp3", "title": "Late Night Coffee", "artist": "chillhop", "mood": "chill" },
+  { "file": "track-02.mp3", "title": "Rainy Afternoon", "artist": "lofi girl", "mood": "chill" },
+  { "file": "track-03.mp3", "title": "Deep Focus", "artist": "study beats", "mood": "focus" },
+  { "file": "track-04.mp3", "title": "Minimal Flow", "artist": "concentration", "mood": "focus" },
+  { "file": "track-05.mp3", "title": "Dream State", "artist": "sleepy", "mood": "sleep" },
+  { "file": "track-06.mp3", "title": "Moonlit Rest", "artist": "night owl", "mood": "sleep" }
+]

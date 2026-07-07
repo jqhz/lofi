@@ -1,0 +1,23 @@
+appId: com.lofi.app
+productName: Lofi
+directories:
+  output: dist
+  buildResources: assets
+files:
+  - '**/*'
+  - '!**/{.git,.github,node_modules}/**'
+extraResources:
+  - from: assets
+    to: assets
+    filter:
+      - '**/*'
+win:
+  target: nsis
+mac:
+  target: dmg
+  category: public.app-category.music
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Audio
